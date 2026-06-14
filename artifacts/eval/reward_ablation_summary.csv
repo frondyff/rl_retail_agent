@@ -1,0 +1,5 @@
+metric,old_reward,new_reward,interpretation
+q_learning_reward,619.5053,733.4633,New reward improved learned-policy return.
+q_learning_stockout_rate,0.3796,0.3316,New reward reduced stockout behavior.
+q_learning_service_level,0.8167,0.847,New reward improved customer service level.
+q_learning_ending_inventory,0.7867,1.5667,New reward encouraged a larger inventory buffer.

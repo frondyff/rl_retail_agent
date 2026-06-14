@@ -1,0 +1,17 @@
+{
+  "required_artifacts": [
+    "artifacts/manifest.json",
+    "artifacts/concepts/mdp_spec.md",
+    "artifacts/q_learning/training_curve.csv",
+    "artifacts/q_learning/q_table.csv",
+    "artifacts/eval/policy_comparison.csv",
+    "artifacts/eval/edge_case_results.csv",
+    "artifacts/eval/reward_ablation_summary.csv",
+    "artifacts/eval/sample_inventory_trace.csv",
+    "artifacts/plots/reward_curve.png",
+    "artifacts/plots/policy_comparison.png",
+    "artifacts/plots/sample_inventory_trace.png",
+    "artifacts/business/deploy_shadow_reject_memo.md"
+  ],
+  "description": "Artifact contract for the retail inventory Q-learning assignment."
+}

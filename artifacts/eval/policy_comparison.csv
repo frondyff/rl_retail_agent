@@ -1,0 +1,4 @@
+policy,avg_reward,reward_std,avg_stockout_rate,avg_service_level,avg_ending_inventory,avg_order_quantity,episodes
+reorder_up_to_baseline,996.8173,344.1918,0.0362,0.9918,4.84,4.9769,150
+q_learning,733.4633,202.0071,0.3316,0.847,1.5667,4.0396,150
+random,236.7845,529.658,0.178,0.8987,10.04,6.0,150
